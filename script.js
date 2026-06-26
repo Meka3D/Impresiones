@@ -2,8 +2,8 @@
    CONFIGURACIÓN — cambiá estos valores sin tocar nada más
    ══════════════════════════════════════════════════════════ */
 const CONFIG = {
-  waNumber:  '5491166246228',            // WhatsApp (sin + ni espacios)
-  instagram: 'https://www.instagram.com/', // URL de tu perfil de Instagram
+  waNumber:  '5491126032422',            // WhatsApp (sin + ni espacios)
+  instagram: 'https://www.instagram.com/meka3d_/', // URL de tu perfil de Instagram
   maxPhotos: 6,
 };
 
@@ -210,11 +210,11 @@ function submitOrder(e) {
   }
 
   let msg = `¡Hola Meka! Quiero hacer un pedido personalizado.\n\n`;
-  msg += `*Nombre:* ${name}\n`;
+  msg += `*A nombre de:* ${name}\n`;
   if (address) msg += `*Dirección:* ${address}\n`;
   msg += `*Pedido:* ${title}\n`;
   msg += `*Descripción:*\n${desc}`;
-  msg += `\n\n📸 _Si tenés fotos de referencia, adjuntalas en este chat — ¡hacen la diferencia!_`;
+  msg += `\n\n_Si tenés fotos de referencia, adjuntalas al mensaje — ¡ayudan!_`;
 
   const a = document.createElement('a');
   a.href = `https://wa.me/${CONFIG.waNumber}?text=${encodeURIComponent(msg)}`;
