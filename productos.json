@@ -1,0 +1,29 @@
+[
+  {
+    "id": "caja-figuritas-mundial-xl",
+    "nombre": "Caja Para Guardar Figuritas Del Mundial XL",
+    "descripcion": "Organizador premium para coleccionistas. Tamaño XL con compartimentos perfectos para tus figuritas.",
+    "badge": "Disponible",
+    "emoji": "🏆",
+    "carpeta": "images/productos/caja-figuritas-mundial-xl",
+    "cta": {
+      "label": "Ver en MercadoLibre →",
+      "href": "https://www.mercadolibre.com.ar/up/MLAU4057543066?matt_tool=89488245&pdp_filters=item_id%3AMLA3421701168&ua=6wGeLXIyNtCSTpPlSAW0vVVhgImL%23origin%3Dshare&sid=share&wid=MLA3421701168&action=copy&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0DMTAwAHNydGMGYXBwX2lkDzkzNjYxOTc0MzM5MjQ1OQABp7XUBiepy10ttEudAPCEBkuh3_AHomHvJT1hor-wjLEVIjJ9vfzoXVGMkX_q_aem_7ldC9GJ1QuF_axUYFrV7PQ",
+      "estilo": "primary",
+      "externo": true
+    }
+  },
+  {
+    "id": "personalizado",
+    "nombre": "Pedido Personalizado",
+    "descripcion": "¿Tenés un diseño propio? Mandanos el archivo y lo imprimimos. También asesoramos si no sabés por dónde empezar.",
+    "badge": null,
+    "emoji": "✏️",
+    "cta": {
+      "label": "Hacer pedido",
+      "href": "#pedido",
+      "estilo": "navy",
+      "externo": false
+    }
+  }
+]
