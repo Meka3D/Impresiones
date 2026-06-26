@@ -265,6 +265,7 @@ nav {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 1.5rem;
+  align-items: start;
 }
 
 /* ── PRODUCT CARD ── */
@@ -596,7 +597,29 @@ nav {
 .btn-map:hover { background: rgba(247,240,230,.18); color: var(--white); }
 .btn-map:disabled { opacity: .3; cursor: default; }
 
-/* ── UPLOAD FOTOS ── */
+/* ── TIP DE FOTOS ── */
+.foto-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  background: rgba(247,240,230,.06);
+  border: 1px solid rgba(247,240,230,.15);
+  border-left: 3px solid var(--orange);
+  border-radius: 5px;
+  padding: .9rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.foto-tip-icon { font-size: 1.2rem; line-height: 1.5; flex-shrink: 0; }
+
+.foto-tip p {
+  font-size: .82rem;
+  color: rgba(247,240,230,.65);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ── UPLOAD FOTOS (estilos conservados, sección removida del form) ── */
 .photo-drop {
   border: 2px dashed rgba(247,240,230,.2);
   border-radius: 6px;

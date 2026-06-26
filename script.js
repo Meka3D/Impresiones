@@ -183,50 +183,13 @@ addressInput.addEventListener('input', () => {
 mapBtn.addEventListener('click', () => {
   const q = addressInput.value.trim();
   if (!q) return;
-  window.open(`https://maps.google.com/?q=${encodeURIComponent(q + ', Buenos Aires, Argentina')}`, '_blank');
+  const a = document.createElement('a');
+  a.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q + ', Buenos Aires, Argentina')}`;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.click();
 });
 
-/* ══════════════════════════════════
-   UPLOAD DE FOTOS
-══════════════════════════════════ */
-const photosInput  = document.getElementById('f-photos');
-const photoPreview = document.getElementById('photoPreview');
-const photoCount   = document.getElementById('photoCount');
-const photoDrop    = document.getElementById('photoDrop');
-
-photosInput.addEventListener('change', updatePhotoPreview);
-
-function updatePhotoPreview() {
-  const files = Array.from(photosInput.files).slice(0, CONFIG.maxPhotos);
-
-  const dt = new DataTransfer();
-  files.forEach(f => dt.items.add(f));
-  photosInput.files = dt.files;
-
-  photoPreview.innerHTML = '';
-  files.forEach(file => {
-    const reader = new FileReader();
-    reader.onload = e => {
-      const img = document.createElement('img');
-      img.src       = e.target.result;
-      img.className = 'photo-thumb';
-      img.alt       = file.name;
-      photoPreview.appendChild(img);
-    };
-    reader.readAsDataURL(file);
-  });
-
-  if (files.length > 0) {
-    photoCount.style.display = 'block';
-    photoCount.textContent   = `${files.length} foto${files.length > 1 ? 's' : ''} seleccionada${files.length > 1 ? 's' : ''}`;
-  } else {
-    photoCount.style.display = 'none';
-  }
-}
-
-photoDrop.addEventListener('dragover',  e => { e.preventDefault(); photoDrop.classList.add('drag-over'); });
-photoDrop.addEventListener('dragleave', ()  => photoDrop.classList.remove('drag-over'));
-photoDrop.addEventListener('drop',      ()  => photoDrop.classList.remove('drag-over'));
 
 /* ══════════════════════════════════
    ENVÍO DEL FORMULARIO → WHATSAPP
@@ -240,7 +203,6 @@ function submitOrder(e) {
   const address = document.getElementById('f-address').value.trim();
   const title   = document.getElementById('f-title').value.trim();
   const desc    = document.getElementById('f-desc').value.trim();
-  const photos  = Array.from(photosInput.files);
 
   if (!name || !title || !desc) {
     alert('Completá los campos obligatorios: nombre, qué querés imprimir y descripción.');
@@ -252,15 +214,13 @@ function submitOrder(e) {
   if (address) msg += `*Dirección:* ${address}\n`;
   msg += `*Pedido:* ${title}\n`;
   msg += `*Descripción:*\n${desc}`;
+  msg += `\n\n📸 _Si tenés fotos de referencia, adjuntalas en este chat — ¡hacen la diferencia!_`;
 
-  /* Las fotos no se pueden adjuntar por URL (limitación de WhatsApp).
-     Se listan los nombres para que el usuario las adjunte en el chat. */
-  if (photos.length > 0) {
-    const nombres = photos.map(f => `  • ${f.name}`).join('\n');
-    msg += `\n\n_Te adjunto ${photos.length} foto${photos.length > 1 ? 's' : ''} de referencia en el chat:_\n${nombres}`;
-  }
-
-  window.open(`https://wa.me/${CONFIG.waNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+  const a = document.createElement('a');
+  a.href = `https://wa.me/${CONFIG.waNumber}?text=${encodeURIComponent(msg)}`;
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+  a.click();
 }
 
 /* ── Inicializar ── */

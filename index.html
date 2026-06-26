@@ -15,10 +15,10 @@
 <nav>
   <div class="nav-inner">
     <a href="#" class="nav-logo">
-      <svg class="logo-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <text x="2" y="26" font-family="'Trebuchet MS', system-ui" font-weight="900" font-size="22" fill="#F7F0E6">mk</text>
-        <circle cx="28" cy="9" r="7" fill="none" stroke="#D4621C" stroke-width="1.8"/>
-        <text x="25" y="12" font-family="system-ui" font-weight="700" font-size="7" fill="#D4621C">3D</text>
+      <svg class="logo-svg" viewBox="0 0 54 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <text x="1" y="25" font-family="'Trebuchet MS', system-ui" font-weight="900" font-size="26" fill="#F7F0E6">mk</text>
+        <circle cx="46" cy="8" r="7.5" fill="none" stroke="#D4621C" stroke-width="1.8"/>
+        <text x="42.5" y="11.5" font-family="system-ui" font-weight="700" font-size="7" fill="#D4621C">3D</text>
       </svg>
       meka
     </a>
@@ -79,7 +79,7 @@
         <ul class="info-list">
           <li>Aceptamos archivos STL, OBJ, o podemos diseñar por vos</li>
           <li>Respondemos en menos de 24 h</li>
-          <li>50% de seña para comenzar</li>
+          <li>50% de seña para comenzar en pagos por transferencia</li>
           <li>Retiros en Núñez o Vicente López</li>
         </ul>
       </div>
@@ -102,7 +102,7 @@
           <div class="input-with-action">
             <input type="text" id="f-address" placeholder="Ej: Av. Cabildo 1234, CABA" autocomplete="street-address">
             <button type="button" class="btn-map" id="btn-map" disabled aria-label="Ver dirección en Google Maps">
-              🗺 Mapa
+              📍 Mapa
             </button>
           </div>
         </div>
@@ -123,16 +123,9 @@
           <textarea id="f-desc" placeholder="Contanos los detalles: material, color, tamaño aproximado, cantidad, uso..." required></textarea>
         </div>
 
-        <div class="form-row">
-          <label>Fotos de referencia <span class="opt-label">(opcional · máx. 6)</span></label>
-          <div class="photo-drop" id="photoDrop">
-            <input type="file" id="f-photos" accept="image/*" multiple aria-label="Adjuntar fotos de referencia">
-            <div class="photo-drop-icon" aria-hidden="true">📎</div>
-            <strong>Adjuntar fotos</strong>
-            <p>JPG, PNG, HEIC — hasta 6 imágenes<br>Se adjuntan en el chat de WhatsApp</p>
-          </div>
-          <div class="photo-preview" id="photoPreview" aria-live="polite"></div>
-          <span class="photo-count" id="photoCount" aria-live="polite"></span>
+        <div class="foto-tip">
+          <span class="foto-tip-icon" aria-hidden="true">📸</span>
+          <p>¿Tenés fotos de referencia? Adjuntalas directamente en el chat de WhatsApp una vez que se abra — ¡ayudan un montón a entender mejor tu pedido!</p>
         </div>
 
         <button type="submit" class="btn btn-wa form-submit">
@@ -142,8 +135,6 @@
           </svg>
           Enviar por WhatsApp
         </button>
-
-        <p class="form-note">Se va a abrir WhatsApp con el mensaje pre-armado.<br>Adjuntá las fotos de referencia directamente en el chat.</p>
 
       </form>
     </div>
