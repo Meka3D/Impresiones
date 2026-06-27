@@ -2,7 +2,7 @@
    CONFIGURACIÓN — cambiá estos valores sin tocar nada más
    ══════════════════════════════════════════════════════════ */
 const CONFIG = {
-  waNumber:  '5491126032422',            // WhatsApp (sin + ni espacios)
+  waNumber:  '5491136986423',            // WhatsApp (sin + ni espacios)
   instagram: 'https://www.instagram.com/meka3d_/', // URL de tu perfil de Instagram
   maxPhotos: 6,
 };
